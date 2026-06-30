@@ -1,0 +1,350 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop Privacy Notice</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'favicon.svg' %}?v=1">
+  <link rel="shortcut icon" href="{% static 'favicon.svg' %}?v=1">
+  <style>
+    :root {
+      --text: #0A1628;
+      --text-dim: #3A4A60;
+      --line: rgba(10, 22, 40, 0.14);
+      --accent: #1D4ED8;
+      --serif: Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      background: #fff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    nav {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.92);
+      position: sticky;
+      top: 0;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    nav .wrap {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: none;
+      padding: 0 32px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 21px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mark svg { width: 15px; height: 15px; }
+    .nav-links a {
+      margin-left: 14px;
+      color: var(--text-dim);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    main { padding: 50px 0 72px; }
+    h1 {
+      margin: 0 0 10px;
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 54px);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 22px;
+      line-height: 1.25;
+    }
+    h3 {
+      margin: 16px 0 8px;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+    p { margin: 0 0 10px; max-width: 76ch; }
+    ul, ol { margin: 0 0 12px 22px; max-width: 76ch; }
+    li { margin-bottom: 6px; }
+    .muted { color: var(--text-dim); }
+    .legal-table-wrap {
+      max-width: 100%;
+      overflow-x: auto;
+      margin: 8px 0 16px;
+    }
+    table {
+      border-collapse: collapse;
+      min-width: 760px;
+      width: 100%;
+      max-width: 980px;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      border: 1px solid var(--line);
+      padding: 10px 11px;
+    }
+    th {
+      background: #F8FAFC;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .contact-box {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 14px 16px;
+      max-width: 76ch;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="/">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5c3.6 4.3 6 7.5 6 10.6a6 6 0 0 1-12 0c0-3.1 2.4-6.3 6-10.6z"/></svg></span>
+        Drop
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/terms/">Terms</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <h1>Drop Privacy Notice</h1>
+      <p class="muted"><strong>Last updated:</strong> July 2026</p>
+
+      <h2>1. Introduction</h2>
+      <p>This notice explains what personal data Drop collects, why, how it's used, who it's shared with, and what rights you have over it. It applies to everyone who uses the Drop app, including the free demo.</p>
+      <p>Drop is built around a simple idea: you speak or type a task or note, and Drop works out what kind of thing it is. To do that, Drop has to process what you say. This notice tells you exactly how.</p>
+
+      <h2>2. Who we are</h2>
+      <p>Drop is provided by <strong>Drop</strong> ("Drop", "we", "us", "our"), and Drop is the data controller for the personal data described in this notice, for the purposes of UK GDPR and the Data Protection Act 2018.</p>
+      <p><strong>Contact:</strong> via our <a href="/contact/">Contact form</a>.</p>
+      <p>UK GDPR requires a way to identify and contact the controller - a monitored contact form satisfies this, the same as an email address would. A registered postal address isn't strictly mandatory, but it's worth adding here once Drop has one (e.g. on incorporation, or a registered office/mailing address).</p>
+
+      <h2>3. Information we collect</h2>
+      <h3>3.1 Information you provide directly</h3>
+      <ul>
+        <li><strong>Account information:</strong> your name, and identifiers from Sign in with Apple (Apple ID relay email if you choose to hide your real email, and a unique Apple identifier).</li>
+        <li><strong>Voice and text input:</strong> anything you say or type into Drop to create a task, note, or reminder - including audio recordings (processed but not retained by Drop - see Section 5), and the transcribed and classified text that comes from them.</li>
+        <li><strong>Household information:</strong> your household's invite code, the names of household members, and which members belong to which household.</li>
+        <li><strong>Subscription information:</strong> your subscription status and renewal date, as provided to us by Apple via StoreKit. We do not receive or store your card details - Apple handles all payment processing.</li>
+      </ul>
+      <h3>3.2 Information about your household and partner</h3>
+      <p>Drop is designed for two people sharing a household. When you create a shared item, or address an item to your partner by name, that content is visible to other members of your household. Section 8.2 explains this in more detail.</p>
+      <h3>3.3 Information collected automatically</h3>
+      <ul>
+        <li><strong>Device and technical data:</strong> device type, operating system version, app version, and crash or error logs, collected to keep the app working and to fix bugs.</li>
+        <li><strong>Usage data:</strong> basic interaction data (for example, which features you use) where this is necessary to operate and improve the service.</li>
+      </ul>
+      <h3>3.4 Information about other people in your content</h3>
+      <p>Drop is built around tags like "Kids," which means the tasks and notes you create may contain personal data about people who are not Drop users - most commonly, your children. Drop processes this information exactly as it processes the rest of your content, on your instruction, as set out in this notice. You're responsible for making sure you have the right to share information about someone else (for example, your child) through Drop.</p>
+
+      <h2>4. How we use your information and why we're allowed to</h2>
+      <div class="legal-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Purpose</th>
+              <th>What we do</th>
+              <th>Legal basis (UK GDPR)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Provide the core service</td>
+              <td>Store, transcribe, classify, tag, and display your tasks and notes</td>
+              <td>Necessary to perform our contract with you</td>
+            </tr>
+            <tr>
+              <td>Transcribe voice input</td>
+              <td>Send audio to OpenAI's Whisper API for transcription</td>
+              <td>Necessary to perform our contract with you</td>
+            </tr>
+            <tr>
+              <td>Classify and tag content</td>
+              <td>Send transcribed/typed text to Anthropic's Claude API for classification</td>
+              <td>Necessary to perform our contract with you</td>
+            </tr>
+            <tr>
+              <td>Connect you with your partner</td>
+              <td>Match household codes, route "for partner" items</td>
+              <td>Necessary to perform our contract with you</td>
+            </tr>
+            <tr>
+              <td>Process your subscription</td>
+              <td>Verify subscription status via Apple StoreKit</td>
+              <td>Necessary to perform our contract with you</td>
+            </tr>
+            <tr>
+              <td>Keep the app secure and working</td>
+              <td>Monitor for bugs, abuse, and technical issues</td>
+              <td>Legitimate interest in running a secure, functioning service</td>
+            </tr>
+            <tr>
+              <td>Respond to support requests</td>
+              <td>Read and reply to messages sent via the contact form</td>
+              <td>Legitimate interest in supporting our users</td>
+            </tr>
+            <tr>
+              <td>Comply with the law</td>
+              <td>Retain records where legally required</td>
+              <td>Legal obligation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We do not use your data for advertising, and we do not sell your personal data to anyone.</p>
+
+      <h2>5. Voice recordings and transcription</h2>
+      <p>When you speak a task or note, the audio is:</p>
+      <ol>
+        <li>Recorded on your device and sent to <strong>OpenAI's Whisper API</strong> for transcription into text.</li>
+        <li>Discarded by Drop once the transcript is returned - Drop does not retain a copy of your voice recordings.</li>
+      </ol>
+      <p>OpenAI processes this audio under their API terms. Based on OpenAI's API data usage policy:</p>
+      <ul>
+        <li>Audio and transcripts sent via the API are retained by OpenAI for <strong>up to 30 days</strong>, then deleted.</li>
+        <li>This data is <strong>not used to train OpenAI's models</strong> by default.</li>
+        <li>OpenAI may retain data for longer only where required to investigate abuse or comply with the law.</li>
+      </ul>
+      <p>See OpenAI's API Data Usage Policy for the current terms: <a href="https://openai.com/policies/api-data-usage-policies/">https://openai.com/policies/api-data-usage-policies/</a> - note this is different from OpenAI's general consumer privacy policy (which covers ChatGPT), since that policy explicitly doesn't apply to API customers like Drop.</p>
+      <p>Because Drop doesn't keep the audio itself, the only place a recording briefly exists outside your device is on OpenAI's systems, for the retention period described above. The text transcript that comes back is then stored and used as described in Section 6.</p>
+
+      <h2>6. AI classification of your content</h2>
+      <p>Once your input is in text form, Drop sends it to <strong>Anthropic's Claude API</strong> (Claude Haiku, and in future Claude Sonnet for features like email parsing and image extraction) to work out:</p>
+      <ul>
+        <li>Whether it's a task or a note</li>
+        <li>Whether it's personal, shared, or addressed to your partner</li>
+        <li>Which of Drop's ten tags it belongs to (Shop, Kids, Home, Health, Finance, Social, Holiday, Work, Admin, Car)</li>
+        <li>Any due date or reminder you've mentioned</li>
+      </ul>
+      <p>This is automated processing, but it doesn't produce legal or similarly significant effects on you - at most, an item gets the wrong tag, which you can correct yourself in the app at any time. Drop does not use this classification to make decisions about you outside the app.</p>
+      <p>Based on Anthropic's published API and data retention policy, data sent through the commercial Claude API is automatically deleted from Anthropic's backend within <strong>30 days</strong> of being sent, is <strong>not used to train Anthropic's models</strong>, and is retained for longer only where needed to enforce Anthropic's usage policy or comply with the law.</p>
+
+      <h2>7. Who we share your information with</h2>
+      <p>We don't sell your data. We share it only with the service providers who help us run Drop, each acting under their own terms:</p>
+      <div class="legal-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Provider</th>
+              <th>What they do</th>
+              <th>What they receive</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>OpenAI</strong></td>
+              <td>Voice transcription (Whisper API)</td>
+              <td>Audio recordings</td>
+            </tr>
+            <tr>
+              <td><strong>Anthropic</strong></td>
+              <td>Content classification (Claude API)</td>
+              <td>Transcribed/typed text</td>
+            </tr>
+            <tr>
+              <td><strong>Apple</strong></td>
+              <td>Sign-in, subscription billing (StoreKit)</td>
+              <td>Account identifiers, subscription status</td>
+            </tr>
+            <tr>
+              <td><strong>Railway</strong></td>
+              <td>Application hosting</td>
+              <td>Your account and content data (text only - see Section 5 on audio), as stored in our database</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We may also share information where required by law, to protect Drop's rights, or in connection with a sale or restructuring of our business (in which case you'll be notified).</p>
+      <h3>7.2 Sharing within your household</h3>
+      <p>This is specific to how Drop works, so it's worth being direct about it: anything you mark as <strong>shared</strong>, or address to your partner <strong>by name</strong>, is visible to the other member(s) of your household. Anything you keep as a <strong>personal</strong> task or note is not shared with your partner through the app. Drop is not a substitute for a conversation about what you do and don't want your partner to see - use the personal/shared distinction deliberately.</p>
+
+      <h2>8. International data transfers</h2>
+      <p>OpenAI and Anthropic may process data outside the UK, including in the United States. Where this happens, we rely on appropriate safeguards recognised under UK GDPR (such as Standard Contractual Clauses or equivalent mechanisms) to ensure your data is protected to a UK standard regardless of where it's processed.</p>
+
+      <h2>9. How long we keep your data</h2>
+      <ul>
+        <li><strong>Account and content data:</strong> kept for as long as your account is active, and deleted without undue delay after your account is deleted, except where we need to retain limited records to comply with the law.</li>
+        <li><strong>Audio recordings:</strong> not retained by Drop at all - see Section 5 for OpenAI's own short-term retention.</li>
+        <li><strong>Data with our processors:</strong> see Sections 5 and 6 for OpenAI and Anthropic's own retention periods, which apply independently of our own.</li>
+      </ul>
+      <p>If you delete your Drop account, your content is removed from our systems within the period above. Content already shared with your household (for example, a shared task) may remain visible to other household members unless they also delete it, since they hold their own copy of that interaction.</p>
+
+      <h2>10. Security</h2>
+      <p>We use industry-standard measures to protect your data, including encryption of data in transit and at rest, and access controls limiting who at Drop can see your content. No system is completely secure, and we can't guarantee absolute security, but we take this seriously and will notify you and the relevant authority of any breach where we're legally required to.</p>
+
+      <h2>11. Children's data</h2>
+      <p>Drop is <strong>not directed at children</strong>, and you must be at least 18 years old to create a Drop account. Section 3.4 explains how we handle the situation where Drop <em>account holders</em> (adults) enter information about their children as part of normal household organisation - that's not the same as children using the service themselves, and we don't knowingly allow anyone under 18 to register an account.</p>
+
+      <h2>12. Your rights</h2>
+      <p>Under UK GDPR, you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> the personal data we hold about you</li>
+        <li><strong>Correct</strong> inaccurate data</li>
+        <li><strong>Delete</strong> your data ("right to be forgotten")</li>
+        <li><strong>Restrict</strong> how we use your data</li>
+        <li><strong>Object</strong> to processing based on legitimate interests</li>
+        <li><strong>Port</strong> your data to another service in a structured format</li>
+        <li><strong>Withdraw consent</strong>, where processing is based on consent</li>
+      </ul>
+      <p>To exercise any of these rights, contact us via our <a href="/contact/">Contact form</a>. We'll respond within one month, as required by law.</p>
+      <p>If you're unhappy with how we've handled your data, you have the right to complain to the UK's data protection regulator:</p>
+      <p><strong>Information Commissioner's Office (ICO)</strong><br>Website: ico.org.uk<br>Phone: 0303 123 1113</p>
+
+      <h2>13. Cookies and tracking</h2>
+      <p>Drop is a native iOS app. We do not currently use third-party analytics, advertising, or tracking SDKs. If this changes, we'll update this notice and, where required, ask for your consent.</p>
+
+      <h2>14. Automated decision-making</h2>
+      <p>As described in Section 6, Drop uses AI to classify your content. This is automated, but you remain in control: every classification can be edited or corrected by you, and no automated decision under Drop produces legal or similarly significant effects on you within the meaning of UK GDPR Article 22.</p>
+
+      <h2>15. Changes to this notice</h2>
+      <p>We may update this notice from time to time, for example if we add new features or change service providers. We'll update the "Last updated" date above, and where changes are significant, we'll notify you in the app.</p>
+
+      <h2>16. Contact us</h2>
+      <p>Questions, requests, or complaints about how Drop handles your data:</p>
+      <div class="contact-box">
+        <p><strong>Contact form:</strong> <a href="/contact/">Contact us</a></p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

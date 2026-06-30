@@ -1,0 +1,210 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop Contact Us</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'favicon.svg' %}?v=1">
+  <link rel="shortcut icon" href="{% static 'favicon.svg' %}?v=1">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #0A1628;
+      --text-dim: #3A4A60;
+      --line: rgba(10, 22, 40, 0.14);
+      --accent: #1D4ED8;
+      --accent-soft: #DBEAFE;
+      --ok-bg: #ECFDF5;
+      --ok-text: #065F46;
+      --serif: Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    nav {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.92);
+      position: sticky;
+      top: 0;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    nav .wrap {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: none;
+      padding: 0 32px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 21px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mark svg {
+      width: 15px;
+      height: 15px;
+    }
+    .nav-links a {
+      margin-left: 14px;
+      color: var(--text-dim);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    main { padding: 64px 0 72px; }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin: 0 0 14px;
+    }
+    .intro {
+      max-width: 52ch;
+      color: var(--text-dim);
+      margin-bottom: 34px;
+      font-size: 17px;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+      background: #fff;
+      box-shadow: 0 22px 55px -35px rgba(10, 22, 40, 0.35);
+    }
+    .ok {
+      border: 1px solid #A7F3D0;
+      background: var(--ok-bg);
+      color: var(--ok-text);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .errorlist {
+      margin: 0 0 8px;
+      padding-left: 18px;
+      color: #B91C1C;
+      font-size: 13px;
+    }
+    .field { margin-bottom: 16px; }
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+    }
+    input, textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 0;
+      padding: 12px 13px;
+      font: inherit;
+      color: var(--text);
+      background: #fff;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-soft);
+    }
+    textarea { min-height: 160px; resize: vertical; }
+    button {
+      border: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 13px 20px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+    button:hover { background: #1A45C0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="/">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5c3.6 4.3 6 7.5 6 10.6a6 6 0 0 1-12 0c0-3.1 2.4-6.3 6-10.6z"/></svg></span>
+        Drop
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap">
+      <h1>Contact us</h1>
+      <p class="intro">Send us a message about support, billing, legal requests, or anything else and we'll get back to you.</p>
+      <div class="card">
+        {% if submitted %}
+          <div class="ok">Thanks - your message has been received.</div>
+        {% endif %}
+        <form method="post">
+          {% csrf_token %}
+
+          <div class="field">
+            <label for="{{ form.name.id_for_label }}">Name</label>
+            {{ form.name }}
+            {{ form.name.errors }}
+          </div>
+
+          <div class="field">
+            <label for="{{ form.email.id_for_label }}">Email</label>
+            {{ form.email }}
+            {{ form.email.errors }}
+          </div>
+
+          <div class="field">
+            <label for="{{ form.subject.id_for_label }}">Subject</label>
+            {{ form.subject }}
+            {{ form.subject.errors }}
+          </div>
+
+          <div class="field">
+            <label for="{{ form.message.id_for_label }}">Message</label>
+            {{ form.message }}
+            {{ form.message.errors }}
+          </div>
+
+          <button type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

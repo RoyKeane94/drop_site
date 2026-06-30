@@ -1,0 +1,318 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drop Terms and Conditions</title>
+  <link rel="icon" type="image/svg+xml" href="{% static 'favicon.svg' %}?v=1">
+  <link rel="shortcut icon" href="{% static 'favicon.svg' %}?v=1">
+  <style>
+    :root {
+      --text: #0A1628;
+      --text-dim: #3A4A60;
+      --line: rgba(10, 22, 40, 0.14);
+      --accent: #1D4ED8;
+      --serif: Georgia, serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      background: #fff;
+    }
+    nav {
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.92);
+      position: sticky;
+      top: 0;
+    }
+    .wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    nav .wrap {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: none;
+      padding: 0 32px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      font-size: 21px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .mark svg {
+      width: 15px;
+      height: 15px;
+    }
+    .nav-links a {
+      margin-left: 14px;
+      color: var(--text-dim);
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    main { padding: 48px 0 72px; }
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 5vw, 56px);
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+    .muted { color: var(--text-dim); margin: 0 0 22px; }
+    .content {
+      max-width: 820px;
+      font-size: 15px;
+    }
+    section { margin-bottom: 24px; }
+    h2 {
+      font-size: 20px;
+      margin: 0 0 10px;
+      line-height: 1.3;
+    }
+    h3 {
+      font-size: 16px;
+      margin: 14px 0 8px;
+      line-height: 1.35;
+    }
+    p { margin: 0 0 10px; }
+    ul { margin: 0 0 12px 20px; }
+    li { margin-bottom: 6px; }
+    .contact-box {
+      border: 1px solid var(--line);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-top: 8px;
+    }
+    .contact-box a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap">
+      <a class="logo" href="/">
+        <span class="mark"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.5c3.6 4.3 6 7.5 6 10.6a6 6 0 0 1-12 0c0-3.1 2.4-6.3 6-10.6z"/></svg></span>
+        Drop
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <div class="wrap content">
+      <h1>Drop - Terms and Conditions</h1>
+      <p class="muted"><strong>Last updated:</strong> July 2026</p>
+
+      <section>
+        <h2>1. Acceptance of these terms</h2>
+        <p>These Terms and Conditions ("Terms") form a legal agreement between you and Drop ("Drop", "we", "us", "our"), governing your use of the Drop iOS application and related services (the "Service"). By creating a Drop account, you agree to these Terms and to our Privacy Notice, which is incorporated into these Terms by reference.</p>
+        <p>If you don't agree to these Terms, don't use Drop.</p>
+      </section>
+
+      <section>
+        <h2>2. Definitions</h2>
+        <ul>
+          <li><strong>"Household"</strong> - a group of two people connected via a shared Household Code, who can see each other's shared content within Drop.</li>
+          <li><strong>"Household Code"</strong> - the permanent 8-character code used to invite a partner to your Household.</li>
+          <li><strong>"Content"</strong> - any task, note, reminder, voice recording, or other material you create, upload, or generate using the Service.</li>
+          <li><strong>"Subscription"</strong> - the paid plan described in Section 7, which unlocks full use of the Service.</li>
+          <li><strong>"You" / "User"</strong> - the individual using the Service under these Terms.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Eligibility</h2>
+        <p>You must be at least 18 years old and capable of forming a binding contract to use Drop. By using the Service, you confirm that you meet this requirement.</p>
+      </section>
+
+      <section>
+        <h2>4. What Drop is</h2>
+        <p>Drop is a household task, note, and reminder app. You speak or type something naturally, and Drop automatically classifies it - as a personal or shared task or note, tagged to one of ten categories - without requiring you to set anything up in advance. Drop is designed for two people managing a household together.</p>
+        <p>Drop is a tool to help you organise your household. It is not a substitute for direct communication with your partner about things that matter, and we don't guarantee that the AI classification will always be accurate (see Section 10).</p>
+      </section>
+
+      <section>
+        <h2>5. Your account</h2>
+        <h3>5.1 Creating an account</h3>
+        <p>You sign up using Sign in with Apple. You're responsible for keeping your Apple ID secure, since it controls access to your Drop account.</p>
+        <h3>5.2 Accuracy</h3>
+        <p>You agree to provide accurate information when setting up your account (for example, your name, which is used to route items addressed to you by your partner).</p>
+        <h3>5.3 One account per person</h3>
+        <p>Each Drop account is for one individual. You shouldn't share your account or Apple ID login with anyone, including your partner - they should create their own account and join your Household using your Household Code.</p>
+      </section>
+
+      <section>
+        <h2>6. Households</h2>
+        <h3>6.1 Joining a Household</h3>
+        <p>Each Household has a permanent 8-character invite code. Anyone who enters that code joins your Household and can see content you mark as shared, or address to them by name.</p>
+        <h3>6.2 Visibility within a Household</h3>
+        <ul>
+          <li>Personal tasks and notes are visible only to you.</li>
+          <li>Shared tasks and notes are visible to all members of your Household.</li>
+          <li>Items addressed "for" a specific Household member by name are visible to you and that member.</li>
+        </ul>
+        <p>You're responsible for deciding what you mark as personal versus shared. Drop is not responsible for content you choose to share with your Household.</p>
+        <h3>6.3 Leaving or removing members</h3>
+        <p>If you leave your Household, or are removed by the other member, your outstanding (incomplete) personal tasks and notes are deleted immediately, and your account details are deleted. This is irreversible - if you rejoin a Household later (including the same one), you'll be starting fresh.</p>
+      </section>
+
+      <section>
+        <h2>7. Subscription and billing</h2>
+        <h3>7.1 Pricing</h3>
+        <p>Drop costs £9.99 per month, per Household, covering all members of that Household for as long as the Subscription remains active - regardless of which member's Apple ID was used to purchase it.</p>
+        <h3>7.2 Free trial</h3>
+        <p>New Households are entitled to a 14-day free trial. The trial is available once per Household. If you don't cancel before the trial ends, your Subscription will begin automatically and you'll be charged.</p>
+        <h3>7.3 Billing and renewal</h3>
+        <p>Subscriptions are sold and billed through Apple's App Store using StoreKit. Your Subscription automatically renews monthly unless you cancel at least 24 hours before the end of the current billing period. Apple will charge your Apple ID account for renewal within 24 hours prior to the end of the current period.</p>
+        <p>We don't process or store your payment details - Apple handles all billing.</p>
+        <h3>7.4 Managing and cancelling</h3>
+        <p>You can manage or cancel your Subscription at any time through your Apple ID account settings. Cancelling stops future renewals but doesn't refund the current billing period.</p>
+        <h3>7.5 Refunds</h3>
+        <p>Refund requests are handled by Apple under the App Store's refund policies, not by Drop directly. We can't issue refunds ourselves.</p>
+        <h3>7.6 Price changes</h3>
+        <p>We may change the Subscription price. If we do, we'll give you advance notice, and the new price will apply from your next renewal after the notice period, in line with Apple's requirements for subscription price changes.</p>
+        <h3>7.7 What happens if the Subscription lapses</h3>
+        <p>If a Household's Subscription isn't renewed, all members of that Household immediately lose access to the Service until the Subscription is reactivated.</p>
+      </section>
+
+      <section>
+        <h2>8. Your Content</h2>
+        <h3>8.1 Ownership</h3>
+        <p>You own the Content you create in Drop. We don't claim ownership over your tasks, notes, or recordings.</p>
+        <h3>8.2 License to us</h3>
+        <p>By using Drop, you grant us a limited licence to store, process, transmit, and display your Content as necessary to operate the Service - including sending it to our service providers (OpenAI, Anthropic) as described in our Privacy Notice. This licence ends when you delete the relevant Content or your account, except where we're required to retain it (for example, for legal compliance, or because we no longer have technical access to it on a provider's backend after their own retention period).</p>
+        <h3>8.3 Responsibility for your Content</h3>
+        <p>You're responsible for what you put into Drop, including:</p>
+        <ul>
+          <li>Making sure you have the right to share any information about other people (including your children, per our Privacy Notice)</li>
+          <li>Not uploading anything unlawful, abusive, or that infringes someone else's rights</li>
+          <li>Recognising that anything you mark as shared is visible to your Household</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>9. AI processing and accuracy</h2>
+        <p>Drop uses AI (OpenAI's Whisper for transcription, Anthropic's Claude for classification) to interpret and organise what you say or type. This means:</p>
+        <ul>
+          <li>Transcription and classification may occasionally be inaccurate - for example, a task might be tagged incorrectly, or a word might be mis-transcribed.</li>
+          <li>You're responsible for reviewing important items (especially dates, reminders, and anything addressed to your partner) and correcting them where needed.</li>
+          <li>Drop is not a substitute for safety-critical reminders (for example, medication schedules) where you need guaranteed delivery - don't rely on Drop alone for anything where a missed or wrong reminder could cause serious harm.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>10. Acceptable use</h2>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Use Drop for any unlawful purpose</li>
+          <li>Attempt to access another person's account or Household without authorisation</li>
+          <li>Reverse-engineer, decompile, or attempt to extract the underlying models or source code of the Service</li>
+          <li>Use the Service to harass, abuse, or harm another person, including a Household member</li>
+          <li>Interfere with the operation of the Service, including through automated scraping or excessive API requests</li>
+          <li>Misrepresent your identity, including your name, in a way designed to misroute content to someone else</li>
+        </ul>
+        <p>We may suspend or terminate accounts that violate this section.</p>
+      </section>
+
+      <section>
+        <h2>11. Third-party services</h2>
+        <p>Drop relies on third-party services to function, including Apple (sign-in and billing), OpenAI (transcription), and Anthropic (classification). Your use of Drop is also subject to:</p>
+        <ul>
+          <li>Apple Media Services Terms and Conditions</li>
+        </ul>
+        <p>We're not responsible for the availability or performance of these third-party services, though we'll do our best to maintain Drop's functionality if one of them has an outage.</p>
+      </section>
+
+      <section>
+        <h2>12. Intellectual property</h2>
+        <p>Drop's name, logo, design, and underlying software are owned by us or our licensors and protected by intellectual property law. These Terms don't grant you any rights to our intellectual property beyond what's needed to use the Service for its intended purpose.</p>
+      </section>
+
+      <section>
+        <h2>13. Suspension and termination</h2>
+        <h3>13.1 By you</h3>
+        <p>You can delete your account at any time from within the app, or by contacting us.</p>
+        <h3>13.2 By us</h3>
+        <p>We may suspend or terminate your access to Drop if you breach these Terms, if required by law, or if we discontinue the Service (in which case we'll give you reasonable notice where possible).</p>
+        <h3>13.3 Effect of termination</h3>
+        <p>On termination, your right to use the Service ends. Your Content will be deleted in line with our Privacy Notice, except where retention is legally required.</p>
+      </section>
+
+      <section>
+        <h2>14. Disclaimers</h2>
+        <p>The Service is provided "as is" and "as available." To the fullest extent permitted by law, we disclaim all warranties, express or implied, including warranties of merchantability, fitness for a particular purpose, and non-infringement. We don't guarantee that the Service will be uninterrupted, error-free, or that AI classification will always be accurate.</p>
+        <p>Nothing in these Terms excludes or limits our liability where it would be unlawful to do so, including liability for death or personal injury caused by negligence, fraud, or breach of the statutory rights you have as a consumer under the Consumer Rights Act 2015.</p>
+      </section>
+
+      <section>
+        <h2>15. Limitation of liability</h2>
+        <p>To the fullest extent permitted by law, Drop's total liability to you arising out of or related to these Terms or the Service is limited to the amount you paid for your Subscription in the 12 months before the claim arose.</p>
+        <p>We're not liable for indirect, incidental, or consequential losses, including loss of data, loss of profits, or loss arising from missed reminders or incorrectly classified content, except where such liability cannot be excluded by law.</p>
+      </section>
+
+      <section>
+        <h2>16. Indemnification</h2>
+        <p>You agree to indemnify and hold Drop harmless from any claims, losses, or damages arising from your breach of these Terms, your misuse of the Service, or Content you submit that infringes someone else's rights.</p>
+      </section>
+
+      <section>
+        <h2>17. Changes to these Terms</h2>
+        <p>We may update these Terms from time to time. If we make material changes, we'll notify you in the app or by email before they take effect. Continuing to use Drop after changes take effect means you accept the updated Terms.</p>
+      </section>
+
+      <section>
+        <h2>18. Governing law and jurisdiction</h2>
+        <p>These Terms are governed by the laws of England and Wales. Any dispute arising from these Terms or your use of the Service is subject to the exclusive jurisdiction of the courts of England and Wales, except that if you're a consumer resident elsewhere, mandatory consumer protection laws of your country of residence may also apply and you may bring proceedings in your local courts.</p>
+      </section>
+
+      <section>
+        <h2>19. General</h2>
+        <ul>
+          <li><strong>Severability:</strong> If any part of these Terms is found unenforceable, the rest remains in effect.</li>
+          <li><strong>Entire agreement:</strong> These Terms, together with our Privacy Notice, are the entire agreement between you and Drop regarding the Service.</li>
+          <li><strong>No waiver:</strong> Our failure to enforce a provision isn't a waiver of our right to do so later.</li>
+          <li><strong>Assignment:</strong> We may assign these Terms in connection with a merger, acquisition, or sale of assets. You may not assign your rights under these Terms without our consent.</li>
+          <li><strong>Third-party rights:</strong> No one other than you and Drop has any right to enforce these Terms (Contracts (Rights of Third Parties) Act 1999 is excluded).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>20. Contact us</h2>
+        <div class="contact-box">
+          <p><strong>Contact form:</strong> <a href="/contact/">Contact us</a></p>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
