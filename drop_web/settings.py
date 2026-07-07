@@ -13,17 +13,36 @@ if not SECRET_KEY:
     else:
         raise RuntimeError("DJANGO_SECRET_KEY must be set in production")
 
-ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.getenv("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1").split(",")
-    if host.strip()
-]
+def _split_env_list(name: str, fallback: str = "") -> list[str]:
+    return [item.strip() for item in os.getenv(name, fallback).split(",") if item.strip()]
 
-CSRF_TRUSTED_ORIGINS = [
-    origin.strip()
-    for origin in os.getenv("DJANGO_CSRF_TRUSTED_ORIGINS", "").split(",")
-    if origin.strip()
-]
+
+def _allowed_hosts() -> list[str]:
+    raw = os.getenv("DJANGO_ALLOWED_HOSTS") or os.getenv("ALLOWED_HOSTS", "localhost,127.0.0.1")
+    hosts = [host.strip() for host in raw.split(",") if host.strip()]
+
+    railway_domain = os.getenv("RAILWAY_PUBLIC_DOMAIN", "").strip()
+    if railway_domain and railway_domain not in hosts:
+        hosts.append(railway_domain)
+
+    if "*" in hosts:
+        hosts = [host for host in hosts if host != "*"]
+        hosts.extend([".railway.app", ".up.railway.app"])
+
+    return hosts or ["localhost", "127.0.0.1"]
+
+
+def _csrf_trusted_origins() -> list[str]:
+    origins = _split_env_list("DJANGO_CSRF_TRUSTED_ORIGINS")
+    railway_domain = os.getenv("RAILWAY_PUBLIC_DOMAIN", "").strip()
+    if railway_domain:
+        origins.append(f"https://{railway_domain}")
+    return list(dict.fromkeys(origins))
+
+
+ALLOWED_HOSTS = _allowed_hosts()
+
+CSRF_TRUSTED_ORIGINS = _csrf_trusted_origins()
 
 INSTALLED_APPS = [
     "django.contrib.admin",
