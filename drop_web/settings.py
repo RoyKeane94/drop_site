@@ -4,6 +4,21 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+
+def _load_env_file() -> None:
+    env_path = BASE_DIR / ".env"
+    if not env_path.exists():
+        return
+    for line in env_path.read_text().splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, value = line.partition("=")
+        os.environ.setdefault(key.strip(), value.strip())
+
+
+_load_env_file()
+
 DEBUG = os.getenv("DJANGO_DEBUG", "false").lower() in ("true", "1", "yes")
 
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY")
@@ -12,6 +27,7 @@ if not SECRET_KEY:
         SECRET_KEY = "dev-only-insecure-key"
     else:
         raise RuntimeError("DJANGO_SECRET_KEY must be set in production")
+
 
 def _split_env_list(name: str, fallback: str = "") -> list[str]:
     return [item.strip() for item in os.getenv(name, fallback).split(",") if item.strip()]
